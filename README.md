@@ -1,7 +1,7 @@
 # 👋 Hi, I'm Madhura Nandini Nada!
 
 \<p align="center">
-&#x20; \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:183B65,100:4776A8&height=200&section=header&text=Madhura%20Nandini&fontSize=40&fontColor=ffffff&animation=fadeIn](https://capsule-render.vercel.app/api?type=waving\&color=0:183B65,100:4776A8\&height=200\&section=header\&text=Madhura%20Nandini\&fontSize=40\&fontColor=ffffff\&animation=fadeIn)" width="100%" />
+&#x20; \<img src=""C:\Users\User\Pictures\PHOTO.jpeg"" width="100%" />
 \</p>
 
 ## 👩‍💻 About Me
